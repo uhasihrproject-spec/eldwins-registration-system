@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h2>StudentSys</h2>
+    <a href="students.html">View Students</a>
+  </nav>
+
+  <div class="container">
+    <h1>Register Student</h1>
+
+    <form id="studentForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="text" id="studentId" placeholder="Student ID" required>
+      <select id="course" required>
+  <option value="">-- Select Course --</option>
+
+  <option>BSc Computer Science</option>
+  <option>BSc Information Technology</option>
+  <option>BSc Information Systems</option>
+  <option>BSc Cyber Security</option>
+  <option>BSc Software Engineering</option>
+  <option>BSc Mobile Computing</option>
+  <option>BSc Data Science and Analytics</option>
+
+  <option>BSc Electrical and Electronic Engineering</option>
+  <option>BSc Computer Engineering</option>
+  <option>BSc Telecommunications Engineering</option>
+
+  <option>BSc Business Administration</option>
+  <option>BSc Accounting</option>
+  <option>BSc Procurement and Supply Chain Management</option>
+  <option>BSc Marketing</option>
+
+  <option>Diploma in Information Technology</option>
+  <option>Diploma in Computer Science</option>
+  <option>Diploma in Business Administration</option>
+
+  <option>HND Computer Science</option>
+  <option>HND Information Technology</option>
+</select>
+
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
